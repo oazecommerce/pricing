@@ -1,0 +1,2186 @@
+[
+  {
+    "line": 8,
+    "product_id": "MARIAFILO_bata-entremeios-off-white-15-20130-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 9,
+    "product_id": "MARIAFILO_anel-metal-ourico-azul-oceano-15-14641-04021",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 10,
+    "product_id": "MARIAFILO_argola-pingente-peixe-articulado-dourado-15-24798-018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 16,
+    "product_id": "MARIAFILO_bata-estampa-dehli-est-delhi---15-25664-36049",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 26,
+    "product_id": "MARIAFILO_bata-manga-longa-estampa-pailin-est-pailin-barrado-a---15-24178-51879",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 30,
+    "product_id": "MARIAFILO_bata-manga-estampa-blink-est-blink-barrado-a---15-24176-51851",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 45,
+    "product_id": "MARIAFILO_blazer-crepe-cropped-calendula-15-13531-04027",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 50,
+    "product_id": "MARIAFILO_blazer-jacquard-onca-est-onca-jacquard---15-16479-30041",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 51,
+    "product_id": "MARIAFILO_blazer-transpasse-crepe-verde-macha-15-17064-04328",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 84,
+    "product_id": "MARIAFILO_blusa-alca-termo-listras-off-white-15-22936-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 90,
+    "product_id": "MARIAFILO_blusa-alcinha-estampa-brush-est-brush---15-21954-09785",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 100,
+    "product_id": "MARIAFILO_blusa-basica-decote-u-pluma-15-22207-09270",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 111,
+    "product_id": "MARIAFILO_blusa-canelada-manga-rosa-01-01-1462-1351",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 112,
+    "product_id": "MARIAFILO_blusa-crepe-alcinha-dupla-decote-v-canario-15-15612-04070",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 113,
+    "product_id": "MARIAFILO_blusa-crepe-sem-manga-pati-pespontada-ametista-15-16442-04014",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 114,
+    "product_id": "MARIAFILO_blusa-cropped-bordada-est-bordado-flor-rosada---15-17511-27796",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 115,
+    "product_id": "MARIAFILO_blusa-cropped-calabaza-branco-15-04327-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 117,
+    "product_id": "MARIAFILO_blusa-cropped-babado-rosa-groselha-15-14258-2608",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 118,
+    "product_id": "MARIAFILO_blusa-cropped-estampa-maya-est-maya---15-13941-27258",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 119,
+    "product_id": "MARIAFILO_blusa-cropped-lastex-laranja-queimado-15-14628-04003",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 120,
+    "product_id": "MARIAFILO_blusa-cropped-listra-hibisco-rosa-15-14254-0288",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 121,
+    "product_id": "MARIAFILO_blusa-cropped-estampa-mini-tacos-est-mini-tacos---15-14638-27385",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 122,
+    "product_id": "MARIAFILO_blusa-cropped-decote-estruturado-verde-avocado-15-12088-2734",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 124,
+    "product_id": "MARIAFILO_blusa-cropped-tricot-jacquard-estampa-faixa-est-faixa---15-14961-27597",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 126,
+    "product_id": "MARIAFILO_blusa-curta-manga-ampla-preto-15-22161-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 146,
+    "product_id": "MARIAFILO_blusa-decote-franzido-verde-maca-15-20592-04313",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 147,
+    "product_id": "MARIAFILO_blusa-decote-v-navy-15-23508-10017",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 156,
+    "product_id": "MARIAFILO_blusa-estampa-acqua-estampado-15-10994-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 167,
+    "product_id": "MARIAFILO_blusa-estampa-pequi-estampado-15-10991-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 168,
+    "product_id": "MARIAFILO_blusa-estampa-jasmim-est-jasmim---15-25657-36047",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 171,
+    "product_id": "MARIAFILO_blusa-estampa-pinata-estampa-pinata-15-13470-27249",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 173,
+    "product_id": "MARIAFILO_blusa-estampa-puerto-est-puerto---15-14261-27292",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 186,
+    "product_id": "MARIAFILO_blusa-ggt-estampa-sandalo-broto-est-sandalo-broto---15-27140-36126",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 192,
+    "product_id": "MARIAFILO_blusa-ggt-viscose-estampa-raia-est-raia --15-15437-27589",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 193,
+    "product_id": "MARIAFILO_blusa-ggt-viscose-richelieu-verde-cactus-15-13554-04022",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 194,
+    "product_id": "MARIAFILO_blusa-gola-babadinho-verde-salvia-15-12782-00066",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 207,
+    "product_id": "MARIAFILO_blusa-manga-barra-dobrada-salvia-15-23492-10024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 216,
+    "product_id": "MARIAFILO_blusa-manga-curta-deslocada-zafira-15-23546-10031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 219,
+    "product_id": "MARIAFILO_blusa-manga-dupla-comprida-preto-15-12211-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 223,
+    "product_id": "MARIAFILO_blusa-manga-listra-acapulco-verde-fresh-15-13710-04019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 226,
+    "product_id": "MARIAFILO_blusa-manga-longa-basica-preto-15-23434-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 228,
+    "product_id": "MARIAFILO_blusa-manga-longa-bordado-isola-hortela-15-22199-09217",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 230,
+    "product_id": "MARIAFILO_blusa-manga-longa-ggt-estampa-aura-est-aura---15-24754-53326",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 248,
+    "product_id": "MARIAFILO_blusa-manga-longa-pala-ggt-preto-15-23210-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 250,
+    "product_id": "MARIAFILO_blusa-manga-longa-pala-ggt-veu-15-23210-10030",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 258,
+    "product_id": "MARIAFILO_blusa-ombro-a-ombro-ggt-fresia-15-27122-09264",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 263,
+    "product_id": "MARIAFILO_blusa-ombro-babado-amora-15-14164-4451",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 269,
+    "product_id": "MARIAFILO_blusa-pala-decote-bordado-preto-15-14421-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 275,
+    "product_id": "MARIAFILO_blusa-pala-manga-ampla-laranja-15-01883-098",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 289,
+    "product_id": "MARIAFILO_blusa-sem-manga-decote-trancado-zafira-15-22920-10031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 292,
+    "product_id": "MARIAFILO_blusa-silk-coracao-bege-concha-15-02209-918",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 310,
+    "product_id": "MARIAFILO_blusa-solta-alcinha-lurex-off-white-15-22386-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 313,
+    "product_id": "MARIAFILO_blusa-tricot-basica-lurex-groselha-15-18296-04130",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 330,
+    "product_id": "MARIAFILO_blusa-tricot-decote-v-manga-curta-perola-15-22565-10020",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 332,
+    "product_id": "MARIAFILO_blusa-tricot-listra-com-lurex-azul-oceano-15-13801-04021",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 338,
+    "product_id": "MARIAFILO_blusa-tricot-manga-ponto-rendado-off-white-15-23116-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 341,
+    "product_id": "MARIAFILO_blusa-tricot-ombro-a-ombro-mogno-15-18414-04127",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 354,
+    "product_id": "MARIAFILO_blusa-tricot-telada-manga-longa-preto-15-23599-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 370,
+    "product_id": "MARIAFILO_blusa-vivo-barra-babado-petunia-15-17831-04153",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 371,
+    "product_id": "MARIAFILO_blusa-um-ombro-tranca-estampa-nautica-est-nautica --15-15440-27590",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 382,
+    "product_id": "MARIAFILO_bolsa-bordado-calmaria-preto-08-03-0331-038",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 384,
+    "product_id": "MARIAFILO_bolsa-juta-especial-15-19179-00052",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 385,
+    "product_id": "MARIAFILO_bolsa-listrada-vermelha-sal-15-22201-04123",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 388,
+    "product_id": "MARIAFILO_bolsa-listrada-verde-lentilha-15-22200-09201",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 395,
+    "product_id": "MARIAFILO_bracelete-resina-elementos-flor-roma-15-14569-04018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 397,
+    "product_id": "MARIAFILO_bracelete-resina-pedra-unica-preto-15-17143-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 402,
+    "product_id": "MARIAFILO_bracelete-snake-prata-15-23062-0029",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 412,
+    "product_id": "MARIAFILO_brinco-resina-tulipa-off-white-15-22375-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 415,
+    "product_id": "MARIAFILO_brinde-mini-guarda-chuva-estampa-botteh-est-botteh-corrido_zafira-15-23411-50045",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 416,
+    "product_id": "MARIAFILO_calca-aleta-botao-azul-oceano-15-14294-04021",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 427,
+    "product_id": "MARIAFILO_calca-algodao-reta-verde-abacate-15-17531-04133",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 443,
+    "product_id": "MARIAFILO_calca-chevron-renda-verde-15-00911-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 445,
+    "product_id": "MARIAFILO_calca-cos-franzido-batata-doce-15-19302-09019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 446,
+    "product_id": "MARIAFILO_calca-couro-detalhe-botoes-verde-macha-15-17171-04328",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 447,
+    "product_id": "MARIAFILO_calca-couro-detalhe-botoes-preto-15-17171-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 449,
+    "product_id": "MARIAFILO_calca-crepe-cos-botoes-perna-afunilada-lagostim-15-13595-04031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 452,
+    "product_id": "MARIAFILO_calca-crepe-pantacourt-calendula-15-13590-04027",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 453,
+    "product_id": "MARIAFILO_calca-crepe-reta-cos-pregueado-vermelho-morango-15-16337-04321",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 467,
+    "product_id": "MARIAFILO_calca-estampa-listra-acafrao-estampa-listra-acafrao-15-13507-27271",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 470,
+    "product_id": "MARIAFILO_calca-estampa-listra-ramos-est-listra-ramos---15-19297-36105",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 484,
+    "product_id": "MARIAFILO_calca-flare-bolso-frente-veu-15-22719-10030",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 508,
+    "product_id": "MARIAFILO_calca-ggt-estampa-paisley-est-paisley-mini---15-20842-09745",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 524,
+    "product_id": "MARIAFILO_calca-jeans-mini-flare-desgaste-jeans-15-25600-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 531,
+    "product_id": "MARIAFILO_calca-jeans-slim-com-fenda-jeans-15-25707-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 541,
+    "product_id": "MARIAFILO_calca-microflare-estampa-isla-est-isla---15-14176-27282",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 551,
+    "product_id": "MARIAFILO_calca-moletom-cos-canelado-preto-15-23792-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 552,
+    "product_id": "MARIAFILO_calca-pala-bordado-brick-15-24916-10096",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 557,
+    "product_id": "MARIAFILO_calca-pala-detalhes-ilhos-zafira-15-23444-10031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 571,
+    "product_id": "MARIAFILO_calca-pantalona-recortes-laterais-dust-15-21848-09263",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 572,
+    "product_id": "MARIAFILO_calca-pantalona-linho-dust-15-21768-09263",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 578,
+    "product_id": "MARIAFILO_calca-pareo-bordado-varanasi-preto-15-20570-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 588,
+    "product_id": "MARIAFILO_calca-punho-elastico-verde-15-06504-1474",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 597,
+    "product_id": "MARIAFILO_calca-reta-alfaiataria-barra-virada-mocha-15-22866-10002",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 603,
+    "product_id": "MARIAFILO_calca-reta-bordado-gold-off-white-15-25332-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 609,
+    "product_id": "MARIAFILO_calca-reta-linho-amarelo-luz-15-06769-2035",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 614,
+    "product_id": "MARIAFILO_calca-reta-pala-v-amarelo-cremoso-15-06798-2601",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 617,
+    "product_id": "MARIAFILO_calca-reta-nervura-vermelho-terroso-15-22846-01036",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 635,
+    "product_id": "MARIAFILO_calca-sarja-detalhes-desfiados-cenoura-15-14051-1573",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 639,
+    "product_id": "MARIAFILO_calca-sarja-estampa-selva-est-selva---15-25602-53880",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 644,
+    "product_id": "MARIAFILO_calca-sarja-reta-barra-larga-selva-15-23026-10025",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 647,
+    "product_id": "MARIAFILO_calca-sarja-resinada-bolsos-caramelo-15-19532-2747",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 648,
+    "product_id": "MARIAFILO_calca-sarja-reta-resinado-preto-15-21158-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 655,
+    "product_id": "MARIAFILO_calca-sarja-veludo-cotele-tachas-selva-15-23050-10025",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 656,
+    "product_id": "MARIAFILO_calca-sarja-skinny-resinada-caramelo-15-19948-2747",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 660,
+    "product_id": "MARIAFILO_calca-sarja-wide-leg-barra-larga-preto-15-24545-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 663,
+    "product_id": "MARIAFILO_calca-sarja-wide-pespontos-branco-15-22045-0001",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 664,
+    "product_id": "MARIAFILO_calca-sarja-wide-recorte-frente-fresia-15-22033-09264",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 666,
+    "product_id": "MARIAFILO_calca-skinny-detonada-clara-azul-15-08454-613",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 670,
+    "product_id": "MARIAFILO_calca-suede-fenda-barra-preto-15-17232-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 686,
+    "product_id": "MARIAFILO_calca-tricot-cos-pespontos-rosa-hibisco-15-11653-1118",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 689,
+    "product_id": "MARIAFILO_calca-tricot-lurex-ouro-15-14917-1511",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 691,
+    "product_id": "MARIAFILO_calca-tricot-listra-com-brilho-grafite-15-16527-067",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 698,
+    "product_id": "MARIAFILO_calca-tricot-peplum-grafica-cenoura-15-13844-1573",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 699,
+    "product_id": "MARIAFILO_calca-tricot-pantacourt-barra-listrada-bege-nogueira-15-00949-2440",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 705,
+    "product_id": "MARIAFILO_calca-tunel-frente-botoes-rosa-persa-15-12170-2736",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 711,
+    "product_id": "MARIAFILO_camisa-algodao-com-top-verde-abacate-15-17510-04133",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 721,
+    "product_id": "MARIAFILO_camisa-botoes-niquel-15-25373-11014",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 724,
+    "product_id": "MARIAFILO_camisa-botoes-preto-15-25373-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 728,
+    "product_id": "MARIAFILO_camisa-estampa-giz-est-giz---15-16051-30002",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 737,
+    "product_id": "MARIAFILO_camisa-ggt-estampa-krabi-est-krabi-b---15-25426-53795",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 738,
+    "product_id": "MARIAFILO_camisa-ggt-estampa-valentine-floral-est-valentine_floral---15-27142-50025",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 743,
+    "product_id": "MARIAFILO_camisa-ggt-veu-15-23753-10030",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 754,
+    "product_id": "MARIAFILO_camisa-sarja-estampa-tiger-est-tiger---15-23651-51412",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 760,
+    "product_id": "MARIAFILO_camisa-sarja-estampa-selva-est-selva---15-25577-53880",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 769,
+    "product_id": "MARIAFILO_camiseta-ggt-petunia-15-19180-04153",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 783,
+    "product_id": "MARIAFILO_casaco-manga-ampla-gola-padre-vermelho-15-08724-2436",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 793,
+    "product_id": "MARIAFILO_casaco-tricot-longo-canelado-alfazema-15-14712-04015",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 806,
+    "product_id": "MARIAFILO_cinto-faixa-fivela-couro-amarelo-dijon-15-11972-2737",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 808,
+    "product_id": "MARIAFILO_clutch-de-palha-palha-15-17472-1528",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 812,
+    "product_id": "MARIAFILO_colar-corrente-metal-cobra-ouro-15-17138-0068",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 819,
+    "product_id": "MARIAFILO_colar-discos-coloridos-cobra-ametista-15-14655-04014",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 823,
+    "product_id": "MARIAFILO_colar-meia-lua-resina-dourado-15-22381-018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 831,
+    "product_id": "MARIAFILO_colete-estampa-asas-estampa-asas-15-11715-2718",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 832,
+    "product_id": "MARIAFILO_colete-estampa-mobile-est-mobile---15-16474-30018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 836,
+    "product_id": "MARIAFILO_colete-jeans-recortes-jeans-15-15154-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 838,
+    "product_id": "MARIAFILO_colete-recortes-manga-pesponto-verde-fresh-15-13999-04019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 839,
+    "product_id": "MARIAFILO_combinacao-saia-preto-15-19150-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 840,
+    "product_id": "MARIAFILO_combinacao-saia-terra-15-18430-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 841,
+    "product_id": "MARIAFILO_combinacao-saia-terra-15-19150-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 842,
+    "product_id": "MARIAFILO_combinacao-short-preto-15-19151-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 843,
+    "product_id": "MARIAFILO_combinacao-short-terra-15-18211-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 844,
+    "product_id": "MARIAFILO_combinacao-short-terra-15-19151-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 845,
+    "product_id": "MARIAFILO_combinacao-vestido-preto-15-19153-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 846,
+    "product_id": "MARIAFILO_combinacao-top-preto-15-19152-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 847,
+    "product_id": "MARIAFILO_combinacao-top-terra-15-19152-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 848,
+    "product_id": "MARIAFILO_combinacao-top-terra-15-18210-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 849,
+    "product_id": "MARIAFILO_combinacao-vestido-terra-15-18431-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 850,
+    "product_id": "MARIAFILO_combinacao-vestido-terra-15-19153-0181",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 858,
+    "product_id": "MARIAFILO_cropped-estampa-encanto-est-encanto---15-18989-33116",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 859,
+    "product_id": "MARIAFILO_cropped-jeans-zigue-zague-escuro-jeans-15-16095-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 860,
+    "product_id": "MARIAFILO_cropped-estampa-losas-est-losas---15-13677-27573",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 861,
+    "product_id": "MARIAFILO_duo-de-necessaires-tigrada-bege-preto-15-20021-13151",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 865,
+    "product_id": "MARIAFILO_espadrille-amarracao-camurca-ocre-15-17398-04000",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 867,
+    "product_id": "MARIAFILO_garrafa-estampa-flourish-est-flourish-a---15-25739-53049",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 870,
+    "product_id": "MARIAFILO_jaqueta-couro-detalhe-bolsos-preto-15-17169-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 871,
+    "product_id": "MARIAFILO_jaqueta-bolsos-caqui-deserto-15-15951-2614",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 872,
+    "product_id": "MARIAFILO_jaqueta-couro-detalhe-bolsos-verde-macha-15-17169-04328",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 874,
+    "product_id": "MARIAFILO_garrafa-estampa-krabi-est-lenco-krabi-a---15-25703-53802",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 877,
+    "product_id": "MARIAFILO_jaqueta-jeans-pesponto-zig-zag-jeans-15-21317-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 881,
+    "product_id": "MARIAFILO_kimono-bordado-floral-ouro-azul-mosaico-15-20223-09027",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 882,
+    "product_id": "MARIAFILO_kimono-estampa-armenia-est-armenia---15-20177-36123",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 884,
+    "product_id": "MARIAFILO_jardineira-veludo-cotele-ginger-15-24666-11020",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 885,
+    "product_id": "MARIAFILO_kimono-faixa-amarracao-off-white-15-16923-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 886,
+    "product_id": "MARIAFILO_kit-frasqueiras-unico-15-14715-045",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 896,
+    "product_id": "MARIAFILO_macacao-bicolor-marrom-15-00957-2195",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 904,
+    "product_id": "MARIAFILO_macacao-listra-uva-rosa-15-08156-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 907,
+    "product_id": "MARIAFILO_macacao-tricot-tqc-mix-lurex-multicolor-multicolor-15-19600-00220",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 908,
+    "product_id": "MARIAFILO_macaquinho-faixa-barbicacho-offwhite-15-08058-055",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 911,
+    "product_id": "MARIAFILO_mala-de-mao-listras-laranja-15-16844-2019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 913,
+    "product_id": "MARIAFILO_necessaire-micangas-cor-azul-mikonos-15-19174-04143",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 917,
+    "product_id": "MARIAFILO_necessaire-moncloa-3-latas-de-chas-unico-15-13359-045",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 919,
+    "product_id": "MARIAFILO_necessaire-micangas-preto-15-18933-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 920,
+    "product_id": "MARIAFILO_necessaire-serena-offwhite-15-10172-055",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 922,
+    "product_id": "MARIAFILO_pull-tricot-intarsia-soul-preto-15-23140-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 931,
+    "product_id": "MARIAFILO_pulseira-enroscada-de-micanga-ameixa-15-14524-04016",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 932,
+    "product_id": "MARIAFILO_pulseira-gomos-resina-cereja-15-13158-010",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 936,
+    "product_id": "MARIAFILO_pulseira-metal-torcida-ouro-velho-15-24460-0179",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 937,
+    "product_id": "MARIAFILO_pulseira-micanga-quadriculada-cancun-15-14529-04013",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 941,
+    "product_id": "MARIAFILO_pulseira-resina-dupla-marfim-15-21153-0065",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 952,
+    "product_id": "MARIAFILO_rasteira-tira-flores-metal-preto-15-14246-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 992,
+    "product_id": "MARIAFILO_regata-estampa-lago-est-lago---15-18574-33143",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1036,
+    "product_id": "MARIAFILO_regata-veludo-decote-v-preto-15-22859-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1045,
+    "product_id": "MARIAFILO_saia-curta-estampa-luz-est-luz---15-14188-27300",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1049,
+    "product_id": "MARIAFILO_saia-curta-estampa-naturaleza-est-naturaleza---15-14953-27577",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1058,
+    "product_id": "MARIAFILO_saia-curta-pala-franzida-preto-15-25694-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1060,
+    "product_id": "MARIAFILO_saia-curta-poa-mocha-branco-15-06011-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1062,
+    "product_id": "MARIAFILO_saia-estampa-peonia-barrado-est-peonia-barrado---15-25689-50071",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1070,
+    "product_id": "MARIAFILO_saia-listras-jeans-e-lagostim-laranja-15-00873-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1102,
+    "product_id": "MARIAFILO_saia-midi-estampa-lush-mix-est-lush-zafira---15-23317-50974",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1109,
+    "product_id": "MARIAFILO_saia-midi-estampa-violet-est-violet-tule---15-25451-53789",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1110,
+    "product_id": "MARIAFILO_saia-midi-estampa-rani-est-rani---15-22270-09772",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1131,
+    "product_id": "MARIAFILO_saia-midi-ggt-torcao-fresia-15-27124-09264",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1141,
+    "product_id": "MARIAFILO_saia-midi-pareo-bordado-eclipse-preto-15-22875-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1142,
+    "product_id": "MARIAFILO_saia-midi-pareo-faixa-zafira-15-22923-10031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1149,
+    "product_id": "MARIAFILO_saia-midi-transpasse-botoes-preto-15-05889-038",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1154,
+    "product_id": "MARIAFILO_saia-sarja-curta-amarracao-branco-15-25539-0002",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1179,
+    "product_id": "MARIAFILO_sandalia-anabela-listrada-verde-fresh-15-14234-04019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1187,
+    "product_id": "MARIAFILO_sandalia-mule-listrada-preto-15-14237-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1191,
+    "product_id": "MARIAFILO_sandalia-rasteira-couro-rebites-preto-15-23627-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1215,
+    "product_id": "MARIAFILO_short-estampa-duna-est-duna---15-25662-50008",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1216,
+    "product_id": "MARIAFILO_short-estampa-mobile-est-mobile---15-16469-30018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1217,
+    "product_id": "MARIAFILO_short-estampa-mantilha-est-matilha---15-13366-27253",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1218,
+    "product_id": "MARIAFILO_short-estonado-bordado-nautico-15-15351-04076",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1228,
+    "product_id": "MARIAFILO_short-pala-com-amarracao-chino-15-15216-04067",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1229,
+    "product_id": "MARIAFILO_short-jeans-destroyed-barra-a-fio-jeans-medio-15-23009-0105",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1230,
+    "product_id": "MARIAFILO_short-pala-vivos-mocha-15-23823-10002",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1236,
+    "product_id": "MARIAFILO_short-sarja-bolso-resinado-grama-15-21444-09216",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1245,
+    "product_id": "MARIAFILO_short-sarja-clochard-sunset-sand-15-25509-01020",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1253,
+    "product_id": "MARIAFILO_short-tela-com-babado-azul-01-06-0171-904",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1254,
+    "product_id": "MARIAFILO_t-shirt-guepardo-foil-preto-15-19878-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1255,
+    "product_id": "MARIAFILO_short-tricot-nervura-lurex-ouro-15-13967-1511",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1256,
+    "product_id": "MARIAFILO_top-algodao-listrado-alcinha-fina-est-listra-acapulco---15-15458-27662",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1257,
+    "product_id": "MARIAFILO_top-algodao-tres-pesponto-alca-larga-preto-15-15460-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1258,
+    "product_id": "MARIAFILO_top-bordado-ornamento-est-bordado-ornamento-flamboyant---15-14851-27600",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1259,
+    "product_id": "MARIAFILO_top-detalhe-elastico-carmim-15-14719-04060",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1260,
+    "product_id": "MARIAFILO_top-detalhe-elastico-amarelo-sol-15-15688-04074",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1261,
+    "product_id": "MARIAFILO_top-drapeado-alcas-rolotes-verde-cactus-15-13621-04022",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1262,
+    "product_id": "MARIAFILO_top-duplo-franzido-bordado-estampa-raia-est-raia --15-15464-27589",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1263,
+    "product_id": "MARIAFILO_top-duplo-franzido-preto-15-15465-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1264,
+    "product_id": "MARIAFILO_top-estampa-cerda-est-cerda-figo---15-15927-30015",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1265,
+    "product_id": "MARIAFILO_top-estampa-cerda-est-cerda---15-15927-30014",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1266,
+    "product_id": "MARIAFILO_top-estampa-coral-est-coral---15-15236-27559",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1267,
+    "product_id": "MARIAFILO_top-estampa-lince-azul-est-lince-azul---15-14852-27417",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1269,
+    "product_id": "MARIAFILO_top-estampa-guapa-est-guapa---15-13879-27254",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1270,
+    "product_id": "MARIAFILO_top-estampa-mobile-est-mobile---15-16326-30018",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1273,
+    "product_id": "MARIAFILO_top-estampa-porcelana-estampa-porcelana-15-15800-24667",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1274,
+    "product_id": "MARIAFILO_top-estampa-paraiso-drapeado-peplum-est-paraiso---15-11938-24208",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1275,
+    "product_id": "MARIAFILO_top-estampa-tulipas-est-tulipas---15-14673-27270",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1276,
+    "product_id": "MARIAFILO_top-pesponto-alca-amarracao-azul-indigo-15-13562-04023",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1277,
+    "product_id": "MARIAFILO_top-recortes-laranja-ginger-15-05476-2192",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1278,
+    "product_id": "MARIAFILO_top-tricot-listra-alca-fina-nautico-15-14929-04076",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1279,
+    "product_id": "MARIAFILO_top-tricot-decote-quadrado-preto-15-16529-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1280,
+    "product_id": "MARIAFILO_top-jacquard-azul-klein-15-16382-04317",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1284,
+    "product_id": "MARIAFILO_top-tricot-trama-bicolor-azul-acapulco-15-15321-04035",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1285,
+    "product_id": "MARIAFILO_tunica-decote-recheio-toranja-15-14008-04002",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1303,
+    "product_id": "MARIAFILO_vestido-alcinha-estampa-violet-est-violet-tule---15-25461-53789",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1315,
+    "product_id": "MARIAFILO_vestido-curto-cupro-preto-15-19229-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1328,
+    "product_id": "MARIAFILO_vestido-curto-estampa-violet-est-violet-tule---15-25448-53789",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1330,
+    "product_id": "MARIAFILO_vestido-curto-estampa-riviera-est-riviera-15-13674-27251",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1332,
+    "product_id": "MARIAFILO_vestido-curto-ggt-estampa-leque-preto-est-leque-preto---15-19222-36025",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1354,
+    "product_id": "MARIAFILO_vestido-estampa-ibis-est-ibis---15-19759-36021",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1355,
+    "product_id": "MARIAFILO_vestido-estampa-sisal-est-sisal---15-27217-50020",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1356,
+    "product_id": "MARIAFILO_vestido-ggt-viscose-estampa-belize-estampa-belize-15-13593-27283",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1357,
+    "product_id": "MARIAFILO_vestido-jeans-alcinha-pala-bordada-jeans-15-25538-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1360,
+    "product_id": "MARIAFILO_vestido-jeans-bojo-alcinha-jeans-15-25536-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1362,
+    "product_id": "MARIAFILO_vestido-jeans-midi-pala-marias-jeans-15-25535-0091",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1364,
+    "product_id": "MARIAFILO_vestido-longo-estampa-jaipur-est-jaipur---15-20197-36051",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1366,
+    "product_id": "MARIAFILO_vestido-longo-franzido-busto-malagueta-15-15747-04069",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1375,
+    "product_id": "MARIAFILO_vestido-longo-listra-uva-rosa-15-07523-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1398,
+    "product_id": "MARIAFILO_vestido-midi-alca-ggt-estampa-relicario-est-relicario---15-23239-50699",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1403,
+    "product_id": "MARIAFILO_vestido-midi-alcinha-estampa-pine-b-est-pine-b---15-25294-53872",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1405,
+    "product_id": "MARIAFILO_vestido-midi-alcinha-pregas-zafira-15-22831-10031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1413,
+    "product_id": "MARIAFILO_vestido-midi-bordado-dev-pluma-15-22305-09270",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1419,
+    "product_id": "MARIAFILO_vestido-midi-bordado-paisley-off-white-15-25311-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1438,
+    "product_id": "MARIAFILO_vestido-midi-decote-profundo-preto-15-23439-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1441,
+    "product_id": "MARIAFILO_vestido-midi-decote-v-bordado-floral-off-white-15-25320-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1442,
+    "product_id": "MARIAFILO_vestido-midi-decote-v-estampa-alpinia-est-alpinia---15-25268-53538",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1443,
+    "product_id": "MARIAFILO_vestido-midi-decote-v-faixa-tachas-preto-15-23478-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1447,
+    "product_id": "MARIAFILO_vestido-midi-decote-v-recorte-preto-15-25690-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1457,
+    "product_id": "MARIAFILO_vestido-midi-estampa-duna-est-duna---15-25661-50008",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1480,
+    "product_id": "MARIAFILO_vestido-midi-estampa-vitral-est-vitral---15-22536-50022",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1481,
+    "product_id": "MARIAFILO_vestido-midi-ggt-bordado-ilhois-e-tachas-preto-15-20488-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1483,
+    "product_id": "MARIAFILO_vestido-midi-estapado-yve-barrado-est-poetry_barrado---15-27212-50695",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1486,
+    "product_id": "MARIAFILO_vestido-midi-ggt-cinto-termocolante-preto-15-19373-0005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1500,
+    "product_id": "MARIAFILO_vestido-midi-ggt-estampa-magnolia-floral-est-magnonia-floral-b---15-23635-51558",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1504,
+    "product_id": "MARIAFILO_vestido-midi-ggt-estampa-sandalo-broto-est-sandalo-broto---15-19364-36126",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1565,
+    "product_id": "MARIAFILO_vestido-seda-midi-poa-hortela-cinza-15-07464-019",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1568,
+    "product_id": "MARIAFILO_vestido-transpasse-estampa-ava-linho-est-ava_linho---15-23365-50916",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1575,
+    "product_id": "MARIAFILO_vestido-tricot-decote-transpassado-renda-off-white-15-18105-0024",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1582,
+    "product_id": "MARIAFILO_vestido-tricot-macrame-franjado-bege-15-21115-0030",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1591,
+    "product_id": "MARIAFILO_vestido-tricot-piscina-acapulco-est-piscina-acapulco---15-15497-27570",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1599,
+    "product_id": "MARIAFILO_vestido-tricot-tela-forro-contraste-rosa-hibisco-15-13769-04005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1600,
+    "product_id": "MARIAFILO_wine-bag-bege-com-rosa-15-16110-004",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  }
+]

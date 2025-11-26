@@ -1,0 +1,1954 @@
+[
+  {
+    "line": 144,
+    "product_id": "FARMRIO_bata-bordado-coracao-160090",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 162,
+    "product_id": "FARMRIO_bata-manguinha-botoes-155446",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 174,
+    "product_id": "FARMRIO_bermuda-bordado-solzin-162009",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 176,
+    "product_id": "FARMRIO_bermuda-ciclista-palavras-doces-jun-159835",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 177,
+    "product_id": "FARMRIO_bermuda-coqueiritos-156111",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 178,
+    "product_id": "FARMRIO_bermuda-coquito-162050",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 209,
+    "product_id": "FARMRIO_bermuda-martim-164551",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 211,
+    "product_id": "FARMRIO_bermuda-martim-164607",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 214,
+    "product_id": "FARMRIO_bermuda-moletom-bioma-167033",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 219,
+    "product_id": "FARMRIO_bermuda-moletom-jacassauro-164656",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 224,
+    "product_id": "FARMRIO_bermuda-moletom-patches-164547",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 226,
+    "product_id": "FARMRIO_bermuda-moletom-tucano-166418",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 232,
+    "product_id": "FARMRIO_bermuda-planetito-off-167947",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 242,
+    "product_id": "FARMRIO_bermuda-sistema-areia-155981",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 265,
+    "product_id": "FARMRIO_biquini-borboletario-162027",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 274,
+    "product_id": "FARMRIO_biquini-gaiata-159846",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 284,
+    "product_id": "FARMRIO_biquini-macazita-161139",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 288,
+    "product_id": "FARMRIO_biquini-ml-recanto-das-flores-155406",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 294,
+    "product_id": "FARMRIO_biquini-palavras-doces-jun-159837",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 298,
+    "product_id": "FARMRIO_biquini-xuxu-jun-159815",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 310,
+    "product_id": "FARMRIO_blusa-alcinha-fio-listrado-vermelho-160138",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 313,
+    "product_id": "FARMRIO_blusa-alcinha-fio-tinto-xadrez-off-160858",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 351,
+    "product_id": "FARMRIO_blusa-basica-manguinha-silk-155035",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 360,
+    "product_id": "FARMRIO_blusa-cerejita-161097",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 368,
+    "product_id": "FARMRIO_blusa-cosmica-off-167942",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 448,
+    "product_id": "FARMRIO_blusa-flor-cosmica-164642",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 461,
+    "product_id": "FARMRIO_blusa-jardim-borboleta-164671",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 482,
+    "product_id": "FARMRIO_blusa-lenco-frutaria-154708",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 483,
+    "product_id": "FARMRIO_blusa-liana-159980",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 489,
+    "product_id": "FARMRIO_blusa-malha-amor-de-flor-preto-155933",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 490,
+    "product_id": "FARMRIO_blusa-malha-balita-preto-161050",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 491,
+    "product_id": "FARMRIO_blusa-malha-borbocosmo-preto-164687",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 492,
+    "product_id": "FARMRIO_blusa-malha-borborango-155322",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 493,
+    "product_id": "FARMRIO_blusa-malha-bordonca-colorido-160191",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 497,
+    "product_id": "FARMRIO_blusa-malha-caramuru-off-155963",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 498,
+    "product_id": "FARMRIO_blusa-malha-chess-160035",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 500,
+    "product_id": "FARMRIO_blusa-malha-cosmotipo-preto-167925",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 502,
+    "product_id": "FARMRIO_blusa-malha-frutaria-rosa-155230",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 503,
+    "product_id": "FARMRIO_blusa-malha-flor-singela-160197",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 504,
+    "product_id": "FARMRIO_blusa-malha-geladinho-159527",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 508,
+    "product_id": "FARMRIO_blusa-malha-jacarinho-rosa-154729",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 512,
+    "product_id": "FARMRIO_blusa-malha-maxi-blim-155188",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 521,
+    "product_id": "FARMRIO_blusa-malha-tullis-off-164653",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 524,
+    "product_id": "FARMRIO_blusa-margaritinha-159978",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 525,
+    "product_id": "FARMRIO_blusa-minha-flo-162000",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 527,
+    "product_id": "FARMRIO_blusa-ml-lycra-palavras-doces-jun-159836",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 541,
+    "product_id": "FARMRIO_blusa-pelucia-mostarda-159829",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 565,
+    "product_id": "FARMRIO_blusa-silk-amazonia-167521",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 572,
+    "product_id": "FARMRIO_blusa-silk-burrica-154302",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 573,
+    "product_id": "FARMRIO_blusa-silk-cosmico-167919",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 574,
+    "product_id": "FARMRIO_blusa-silk-caramuru-sb-155058",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 578,
+    "product_id": "FARMRIO_blusa-silk-flor-cosmica-167956",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 579,
+    "product_id": "FARMRIO_blusa-silk-frutas-167536",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 582,
+    "product_id": "FARMRIO_blusa-silk-marezinha-159528",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 585,
+    "product_id": "FARMRIO_blusa-silk-sereia-162077",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 588,
+    "product_id": "FARMRIO_blusa-tucano-rainbow-166367",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 590,
+    "product_id": "FARMRIO_blusa-tule-paleta-160153",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 592,
+    "product_id": "FARMRIO_blusa-ventinho-159830",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 769,
+    "product_id": "FARMRIO_bolsa-maternidade-fabula-zumzum-estrelinha-171877",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 924,
+    "product_id": "FARMRIO_bone-fabula-zumzum-jacarudo-171879",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 926,
+    "product_id": "FARMRIO_bone-fabula-zumzum-margarida-xadrez-171872",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 927,
+    "product_id": "FARMRIO_bone-fabula-zumzum-oncinha-171868",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1054,
+    "product_id": "FARMRIO_calca-flor-cosmica-164643",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1055,
+    "product_id": "FARMRIO_calca-florencia-off-166965",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1057,
+    "product_id": "FARMRIO_calca-frutifica-167540",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1077,
+    "product_id": "FARMRIO_calca-mais-flores-166431",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1078,
+    "product_id": "FARMRIO_calca-martim-164552",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1080,
+    "product_id": "FARMRIO_calca-martim-164608",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1084,
+    "product_id": "FARMRIO_calca-moletom-animalia-164662",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1087,
+    "product_id": "FARMRIO_calca-moletom-borbocosmo-164677",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1088,
+    "product_id": "FARMRIO_calca-moletom-dinolinha-166420",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1091,
+    "product_id": "FARMRIO_calca-moletom-morangueiro-off-159529",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1092,
+    "product_id": "FARMRIO_calca-moletom-voo-do-tucano-166415",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1093,
+    "product_id": "FARMRIO_calca-moletom-tullis-164652",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1157,
+    "product_id": "FARMRIO_camisa-bioma-167039",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1158,
+    "product_id": "FARMRIO_camisa-bizu-159873",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1162,
+    "product_id": "FARMRIO_camisa-bordado-bananeirinha-154720",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1169,
+    "product_id": "FARMRIO_camisa-coqueirito-156110",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1240,
+    "product_id": "FARMRIO_camiseta-malha-bioma-preto-167035",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1241,
+    "product_id": "FARMRIO_camiseta-malha-bordejo-154716",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1242,
+    "product_id": "FARMRIO_camiseta-malha-cadeira-160005",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1244,
+    "product_id": "FARMRIO_camiseta-malha-ceu-cosmico-168404",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1246,
+    "product_id": "FARMRIO_camiseta-malha-cloud-160004",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1247,
+    "product_id": "FARMRIO_camiseta-malha-coqueiritos-156119",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1251,
+    "product_id": "FARMRIO_camiseta-malha-folharia-164660",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1262,
+    "product_id": "FARMRIO_camiseta-malha-sistema-azul-155211",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1264,
+    "product_id": "FARMRIO_camiseta-malha-tatuzera-154677",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1270,
+    "product_id": "FARMRIO_camiseta-oversized-malha-xadrezinho-161347",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1297,
+    "product_id": "FARMRIO_camiseta-silk-planetito-brilha-167921",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1308,
+    "product_id": "FARMRIO_camiseta-uv-cromic-160001",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1321,
+    "product_id": "FARMRIO_cardigan-pelinho-cores-164596",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1324,
+    "product_id": "FARMRIO_cardigan-pelinho-cores-164614",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1359,
+    "product_id": "FARMRIO_casaco-lua-astral-rosa-164708",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1362,
+    "product_id": "FARMRIO_casaco-moletom-borbocosmo-amarelo-164676",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1365,
+    "product_id": "FARMRIO_casaco-moletom-dinolinha-166425",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1367,
+    "product_id": "FARMRIO_casaco-moletom-voo-do-tucano-166414",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1368,
+    "product_id": "FARMRIO_casaco-moletom-tullis-off-164651",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1370,
+    "product_id": "FARMRIO_casaco-moletom-fui-lagarta-160155",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1372,
+    "product_id": "FARMRIO_casaco-planetonico-167915",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1373,
+    "product_id": "FARMRIO_casaco-tucano-rainbow-166359",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1374,
+    "product_id": "FARMRIO_casaco-sherpa-cosmoiris-167946",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1426,
+    "product_id": "FARMRIO_colar-caramuru-155913",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1473,
+    "product_id": "FARMRIO_conjunto-uv-bb-brinquedino-161978",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1474,
+    "product_id": "FARMRIO_conjunto-uv-bb-matizes-jun-159817",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1517,
+    "product_id": "FARMRIO_corta-vento-animais-amazonicos-164528",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1541,
+    "product_id": "FARMRIO_estojo-box-fabula-zumzum-amor-de-flor-171652",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1542,
+    "product_id": "FARMRIO_estojo-box-fabula-zumzum-balita-171648",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1543,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-caras-e-bocas-171644",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1544,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-carimbo-171640",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1545,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-dino-selva-171645",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1546,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-flor-pix-171863",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1547,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-jacarudo-171646",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1548,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-margarida-xadrez-171874",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1550,
+    "product_id": "FARMRIO_estojo-fabula-zumzum-noite-feliz-171876",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1553,
+    "product_id": "FARMRIO_estojo-triplo-fabula-zumzum-sereia-171639",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1556,
+    "product_id": "FARMRIO_estojo-tubarao-162495",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1558,
+    "product_id": "FARMRIO_fantasia-colombina-do-amor-163383",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1571,
+    "product_id": "FARMRIO_garrafa-330ml-fabula-zumzum-carimbo-171649",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1573,
+    "product_id": "FARMRIO_garrafa-330ml-fabula-zumzum-dino-selva-171635",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1575,
+    "product_id": "FARMRIO_garrafa-330ml-fabula-zumzum-jacarudo-171865",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1682,
+    "product_id": "FARMRIO_garrafa-tubarao-162505",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1683,
+    "product_id": "FARMRIO_garrafinha-350-ml-fabula-zumzum-caras-e-bocas-171641",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1685,
+    "product_id": "FARMRIO_garrafinha-350-ml-fabula-zumzum-flor-pix-171837",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1687,
+    "product_id": "FARMRIO_garrafinha-350-ml-fabula-zumzum-noite-feliz-171864",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1699,
+    "product_id": "FARMRIO_guarda-chuva-fabula-zumzum-jacarudo-171866",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1700,
+    "product_id": "FARMRIO_guarda-chuva-fabula-zumzum-margarida-xadrez-171647",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1701,
+    "product_id": "FARMRIO_guarda-chuva-fabula-zumzum-oncinha-171867",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1751,
+    "product_id": "FARMRIO_jardineira-bebe-malha-jacassaurinho-164733",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1754,
+    "product_id": "FARMRIO_jardineira-sarja-bordado-cacau-167524",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1755,
+    "product_id": "FARMRIO_jardineira-junino-listrado-168195",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1793,
+    "product_id": "FARMRIO_lancheira-fabula-zumzum-caras-e-bocas-171875",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1794,
+    "product_id": "FARMRIO_lancheira-fabula-zumzum-carimbo-171651",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1805,
+    "product_id": "FARMRIO_legging-basico-cores-155031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1811,
+    "product_id": "FARMRIO_legging-tricot-onca-167029",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1833,
+    "product_id": "FARMRIO_macacao-barrado-cosmos-168072",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1846,
+    "product_id": "FARMRIO_macacao-cosmoiris-167941",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1877,
+    "product_id": "FARMRIO_macacao-midi-liso-off-162120",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1884,
+    "product_id": "FARMRIO_macaquinho-bebe-junino-bandeirinhas-168194",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1885,
+    "product_id": "FARMRIO_macaquinho-bebe-listrado-beirinha-154683",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1889,
+    "product_id": "FARMRIO_macaquinho-bebe-malha-jacassauro-mini-164670",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1894,
+    "product_id": "FARMRIO_macaquinho-bebe-malha-zum-160832",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1896,
+    "product_id": "FARMRIO_macaquinho-bebe-tucunare-167599",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1898,
+    "product_id": "FARMRIO_macaquinho-carimbo-155339",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1934,
+    "product_id": "FARMRIO_maio-bananoca-160192",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1935,
+    "product_id": "FARMRIO_maio-borboletario-162033",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1955,
+    "product_id": "FARMRIO_maio-estrela-do-mar-162031",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1956,
+    "product_id": "FARMRIO_maio-frutaria-155426",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1961,
+    "product_id": "FARMRIO_maio-limoeiro-155400",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 1962,
+    "product_id": "FARMRIO_maio-matizes-jun-159814",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2010,
+    "product_id": "FARMRIO_meia-calca-florada-164548",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2015,
+    "product_id": "FARMRIO_meia-calca-listra-radiante-166352",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2016,
+    "product_id": "FARMRIO_meia-calca-listra-radiante-166354",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2017,
+    "product_id": "FARMRIO_meia-calca-pintinhas-166948",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2093,
+    "product_id": "FARMRIO_mochila-carrinho-tubarao-162492",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2095,
+    "product_id": "FARMRIO_mochila-de-carrinho-fabula-zumzum-caras-e-bocas-171878",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2096,
+    "product_id": "FARMRIO_mochila-de-carrinho-fabula-zumzum-flor-pix-171839",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2097,
+    "product_id": "FARMRIO_mochila-de-carrinho-fabula-zumzum-noite-feliz-171861",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2098,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-amor-de-flor-171650",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2099,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-balita-171638",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2100,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-carimbo-171643",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2101,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-dino-selva-171654",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2102,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-jacarudo-171859",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2104,
+    "product_id": "FARMRIO_mochila-de-rodinhas-fabula-zumzum-margarida-xadrez-171873",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2105,
+    "product_id": "FARMRIO_mochila-detalhes-de-jacare-fabula-zumzum-jacarudo-171642",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2106,
+    "product_id": "FARMRIO_mochila-fabula-zumzum-caras-e-bocas-171840",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2107,
+    "product_id": "FARMRIO_mochila-fabula-zumzum-carimbo-171653",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2108,
+    "product_id": "FARMRIO_mochila-fabula-zumzum-dino-selva-171655",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2109,
+    "product_id": "FARMRIO_mochila-fabula-zumzum-flor-pix-171836",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2112,
+    "product_id": "FARMRIO_mochila-fabula-zumzum-jacarudo-171841",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2119,
+    "product_id": "FARMRIO_mochila-maternidade-fabula-zumzum-estrelinha-171869",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2120,
+    "product_id": "FARMRIO_mochila-maternidade-fabula-zumzum-bem-me-quer-171862",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2163,
+    "product_id": "FARMRIO_moletom-basico-cores-164623",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2165,
+    "product_id": "FARMRIO_moletom-basico-cores-164546",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2169,
+    "product_id": "FARMRIO_moletom-bebe-capuz-jaca-verde-155921",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2171,
+    "product_id": "FARMRIO_moletom-bebe-capuz-jacassaurinho-164731",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2238,
+    "product_id": "FARMRIO_parka-flor-cosmica-164644",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2277,
+    "product_id": "FARMRIO_pochete-maca-160848",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2286,
+    "product_id": "FARMRIO_porta-incenso-astral-sol-selos-misticos_rosa-manjuba-357272-42249",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2306,
+    "product_id": "FARMRIO_puffer-nylon-166943",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2307,
+    "product_id": "FARMRIO_puffer-jacassauro-167032",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2315,
+    "product_id": "FARMRIO_pullover-tricot-onca-167028",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2409,
+    "product_id": "FARMRIO_rib-basico-ml-164615",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2437,
+    "product_id": "FARMRIO_saia-babado-jacquard-branco-tela-350656-10066",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2439,
+    "product_id": "FARMRIO_saia-babado-jacquard-preto-350656-0013",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2454,
+    "product_id": "FARMRIO_saia-bordada-florada-mini-166964",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2553,
+    "product_id": "FARMRIO_saia-junino-xadrez-coracao-168454",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2580,
+    "product_id": "FARMRIO_saia-midi-florita-161990",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2752,
+    "product_id": "FARMRIO_short-basico-malha-cores-159542",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2753,
+    "product_id": "FARMRIO_short-bate-coracao-161995",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2755,
+    "product_id": "FARMRIO_short-bioma-167036",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2763,
+    "product_id": "FARMRIO_short-bolsos-liso-162100",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2764,
+    "product_id": "FARMRIO_short-bolsos-liso-162101",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2776,
+    "product_id": "FARMRIO_short-cerejita-161069",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2785,
+    "product_id": "FARMRIO_short-coraflor-155316",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2845,
+    "product_id": "FARMRIO_short-floronca-155060",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2846,
+    "product_id": "FARMRIO_short-frozao-159900",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2847,
+    "product_id": "FARMRIO_short-frutaria-155224",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2882,
+    "product_id": "FARMRIO_short-limoeiro-155226",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2891,
+    "product_id": "FARMRIO_short-malha-dina-160162",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2899,
+    "product_id": "FARMRIO_short-malha-ladrilho-jun-159834",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2902,
+    "product_id": "FARMRIO_short-malha-picnic-amarelo-161032",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2907,
+    "product_id": "FARMRIO_short-malha-taua-flor-155343",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2908,
+    "product_id": "FARMRIO_short-meu-mangue-154695",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2934,
+    "product_id": "FARMRIO_short-nino-folharia-azul-164525",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2938,
+    "product_id": "FARMRIO_short-onca-pixel-159819",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2939,
+    "product_id": "FARMRIO_short-onca-pixel-159949",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2948,
+    "product_id": "FARMRIO_short-prima-159827",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 2979,
+    "product_id": "FARMRIO_short-sarja-caramuru-159550",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3022,
+    "product_id": "FARMRIO_sunga-bb-sistema-155439",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3024,
+    "product_id": "FARMRIO_sunga-matizes-jun-159816",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3253,
+    "product_id": "FARMRIO_top-chita-plim-156146",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3266,
+    "product_id": "FARMRIO_top-cropped-lacinho-liso-162103",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3344,
+    "product_id": "FARMRIO_top-fio-tinto-listras-pb-160860",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3348,
+    "product_id": "FARMRIO_top-florita-161997",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3356,
+    "product_id": "FARMRIO_top-fresquinha-preto-167026",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3357,
+    "product_id": "FARMRIO_top-frutifica-167597",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3410,
+    "product_id": "FARMRIO_top-picnic-vermelho-159563",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3418,
+    "product_id": "FARMRIO_top-rib-basico-cores-164559",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3420,
+    "product_id": "FARMRIO_top-rib-basico-cores-164543",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3421,
+    "product_id": "FARMRIO_top-rib-basico-cores-164597",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3486,
+    "product_id": "FARMRIO_tricot-bebe-bordado-borbo-164531",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3550,
+    "product_id": "FARMRIO_vestido-amazonas-164683",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3576,
+    "product_id": "FARMRIO_vestido-barrado-flo-162089",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3590,
+    "product_id": "FARMRIO_vestido-bebe-florada-mini-166931",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3591,
+    "product_id": "FARMRIO_vestido-bebe-junino-bandeirinhas-168193",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3593,
+    "product_id": "FARMRIO_vestido-bebe-junino-listra-coracao-168384",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3594,
+    "product_id": "FARMRIO_vestido-bebe-malha-cosmoiris-167931",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3607,
+    "product_id": "FARMRIO_vestido-borbocosmo-164641",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3862,
+    "product_id": "FARMRIO_vestido-curto-listra-floral-picnic-floral-picnic_off-white-363677-53955",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3942,
+    "product_id": "FARMRIO_vestido-flor-cosmica-164711",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3944,
+    "product_id": "FARMRIO_vestido-florencia-166968",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3969,
+    "product_id": "FARMRIO_vestido-jaguarainbow-154689",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3970,
+    "product_id": "FARMRIO_vestido-jardim-borboleta-167040",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3988,
+    "product_id": "FARMRIO_vestido-lenco-animalia-off-167537",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3991,
+    "product_id": "FARMRIO_vestido-lenco-animalia-preto-167525",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 3996,
+    "product_id": "FARMRIO_vestido-lenco-florada-166969",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4094,
+    "product_id": "FARMRIO_vestido-malha-animalia-164663",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4096,
+    "product_id": "FARMRIO_vestido-malha-borbocosmo-preto-164685",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4105,
+    "product_id": "FARMRIO_vestido-malha-florindo-164665",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4112,
+    "product_id": "FARMRIO_vestido-malha-mix-chita-tropical-156143",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4120,
+    "product_id": "FARMRIO_vestido-malha-recanto-de-flor-off-154674",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4219,
+    "product_id": "FARMRIO_vestido-rainha-das-aguas-164648",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4221,
+    "product_id": "FARMRIO_vestido-reconcavo-154709",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  },
+  {
+    "line": 4268,
+    "product_id": "FARMRIO_vestido-silk-amazonia-viva-167528",
+    "missing_fields": [
+      "name"
+    ],
+    "error": "Campos obrigatórios vazios: name"
+  }
+]
