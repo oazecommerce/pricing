@@ -63,3 +63,11 @@ if __name__ == "__main__":
         base_url="https://www.farmrio.com.br",
         segment="Premium Fashion"
     )
+
+    # Inserir Shoulder
+    insert_competitor(
+        competitor_id="SHOULDER",
+        competitor_name="Shoulder",
+        base_url="https://www.shoulder.com.br",
+        segment="Premium Fashion"
+    )

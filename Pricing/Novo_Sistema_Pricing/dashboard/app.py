@@ -34,24 +34,31 @@ st.markdown("---")
 with st.sidebar:
     st.header("🔍 Filtros")
     
-    # Filtro de período
-    periodo = st.selectbox(
-        "📅 Período",
-        ["Hoje", "Últimos 7 dias", "Últimos 30 dias", "Customizado"]
-    )
+    # Filtro de Data de Referência (Snapshot)
+    st.subheader("📅 Data de Referência")
     
-    if periodo == "Customizado":
-        data_inicio = st.date_input("Data início")
-        data_fim = st.date_input("Data fim")
-    else:
-        if periodo == "Hoje":
-            dias = 0
-        elif periodo == "Últimos 7 dias":
-            dias = 7
+    try:
+        query_datas = f"""
+        SELECT DISTINCT DATE(captured_at) as data_coleta
+        FROM `{PROJECT_ID}.{DATASET_ID}.dim_products`
+        ORDER BY 1 DESC
+        """
+        df_datas = run_query(query_datas)
+        
+        if not df_datas.empty:
+            datas_disponiveis = df_datas['data_coleta'].tolist()
+            data_referencia = st.selectbox(
+                "Selecione a data",
+                options=datas_disponiveis,
+                index=0
+            )
         else:
-            dias = 30
-        data_inicio = datetime.now() - timedelta(days=dias)
-        data_fim = datetime.now()
+            st.error("Nenhuma data encontrada.")
+            data_referencia = datetime.now().date()
+            
+    except Exception as e:
+        st.error(f"Erro ao carregar datas: {e}")
+        data_referencia = datetime.now().date()
     
     # Filtro de concorrentes
     st.subheader("🏢 Concorrentes")
@@ -76,6 +83,29 @@ with st.sidebar:
                 format_func=lambda x: df_concorrentes[df_concorrentes['competitor_id']==x]['competitor_name'].values[0],
                 default=df_concorrentes['competitor_id'].tolist()
             )
+            
+        # Resumo de produtos por concorrente na data selecionada
+        if concorrentes_selecionados:
+            st.markdown("---")
+            st.caption(f"📊 Resumo em {data_referencia}:")
+            
+            conc_str_filter = "', '".join(concorrentes_selecionados)
+            query_resumo_sidebar = f"""
+            SELECT c.competitor_name, COUNT(p.product_id) as total
+            FROM `{PROJECT_ID}.{DATASET_ID}.dim_products` p
+            JOIN `{PROJECT_ID}.{DATASET_ID}.dim_competitors` c ON p.competitor_id = c.competitor_id
+            WHERE DATE(p.captured_at) = '{data_referencia}'
+              AND p.competitor_id IN ('{conc_str_filter}')
+            GROUP BY 1
+            ORDER BY 2 DESC
+            """
+            try:
+                df_resumo = run_query(query_resumo_sidebar)
+                for _, row in df_resumo.iterrows():
+                    st.text(f"{row['competitor_name']}: {row['total']}")
+            except:
+                pass
+                
     except Exception as e:
         st.error(f"Erro ao carregar concorrentes: {e}")
         concorrentes_selecionados = []
@@ -142,8 +172,7 @@ grupos_str = "', '".join(grupos_selecionados)
 where_clause = f"""
     competitor_id IN ('{concorrentes_str}')
     AND category_group IN ('{grupos_str}')
-    AND captured_at >= TIMESTAMP('{data_inicio}')
-    AND captured_at <= TIMESTAMP('{data_fim}')
+    AND DATE(captured_at) = '{data_referencia}'
 """
 
 if subgrupos_selecionados:
@@ -471,6 +500,175 @@ try:
         
 except Exception as e:
     st.error(f"Erro ao carregar Boxplot: {e}")
+
+st.markdown("---")
+
+# Seção 5: Análise de Composição (Materiais)
+st.header("🧶 Análise de Composição (Materiais)")
+
+query_materiais = f"""
+SELECT 
+    p.competitor_id,
+    c.competitor_name,
+    p.material_raw,
+    p.category_normalized
+FROM `{PROJECT_ID}.{DATASET_ID}.dim_products` p
+JOIN `{PROJECT_ID}.{DATASET_ID}.dim_competitors` c ON p.competitor_id = c.competitor_id
+WHERE {where_clause.replace('competitor_id', 'p.competitor_id').replace('category_group', 'p.category_group').replace('category_normalized', 'p.category_normalized').replace('captured_at', 'p.captured_at')}
+  AND p.material_raw IS NOT NULL
+"""
+
+try:
+    df_materiais = run_query(query_materiais)
+    
+    if not df_materiais.empty:
+        # Lista expandida de materiais
+        materiais_comuns = [
+            'Algodão', 'Viscose', 'Poliéster', 'Linho', 'Poliamida', 
+            'Elastano', 'Acrílico', 'Lã', 'Seda', 'Liocel', 'Modal',
+            'Acetato', 'Cupro', 'Couro', 'Poliuretano', 'Ramie', 
+            'Bambu', 'Nylon', 'Rayon', 'Tencel'
+        ]
+        
+        # Processamento dos dados
+        dados_materiais = []
+        
+        for _, row in df_materiais.iterrows():
+            mat_raw = str(row['material_raw']).title()
+            cat_norm = row['category_normalized'] if row['category_normalized'] else 'Não Identificado'
+            
+            encontrou = False
+            for mat in materiais_comuns:
+                if mat in mat_raw:
+                    dados_materiais.append({
+                        'Concorrente': row['competitor_name'],
+                        'Categoria': cat_norm,
+                        'Material': mat
+                    })
+                    encontrou = True
+            
+            if not encontrou:
+                dados_materiais.append({
+                    'Concorrente': row['competitor_name'],
+                    'Categoria': cat_norm,
+                    'Material': 'Outros'
+                })
+        
+        df_mat_processed = pd.DataFrame(dados_materiais)
+        
+        # Abas para diferentes visões
+        tab_cat, tab_heat = st.tabs(["📊 Por Categoria", "🔥 Mapa de Calor (Geral)"])
+        
+        with tab_cat:
+            st.subheader("Distribuição de Materiais por Categoria")
+            
+            # Filtro de Categoria
+            categorias_disponiveis = sorted(df_mat_processed['Categoria'].unique())
+            cat_selecionada = st.selectbox("Selecione a Categoria:", options=categorias_disponiveis)
+            
+            df_cat_filtered = df_mat_processed[df_mat_processed['Categoria'] == cat_selecionada]
+            
+            if not df_cat_filtered.empty:
+                # Agrupamento
+                df_chart = df_cat_filtered.groupby(['Concorrente', 'Material']).size().reset_index(name='Contagem')
+                
+                # Calcular % dentro do concorrente
+                df_chart['Total_Concorrente'] = df_chart.groupby('Concorrente')['Contagem'].transform('sum')
+                df_chart['Percentual'] = (df_chart['Contagem'] / df_chart['Total_Concorrente'] * 100).round(1)
+                
+                fig_mat = px.bar(
+                    df_chart,
+                    x="Concorrente",
+                    y="Percentual",
+                    color="Material",
+                    title=f"Composição em '{cat_selecionada}'",
+                    text="Percentual",
+                    hover_data=["Contagem"]
+                )
+                fig_mat.update_traces(texttemplate='%{text}%', textposition='inside')
+                st.plotly_chart(fig_mat, use_container_width=True)
+            else:
+                st.warning(f"Sem dados para a categoria {cat_selecionada}")
+
+        with tab_heat:
+            st.subheader("Intensidade de Uso de Materiais por Categoria")
+            
+            # Filtro de Concorrente para o Heatmap
+            concorrentes_heat = sorted(df_mat_processed['Concorrente'].unique())
+            conc_selecionado_heat = st.selectbox(
+                "Filtrar por Concorrente (Heatmap):", 
+                options=["Todos"] + concorrentes_heat
+            )
+            
+            if conc_selecionado_heat != "Todos":
+                df_heat_filtered = df_mat_processed[df_mat_processed['Concorrente'] == conc_selecionado_heat]
+                title_heat = f"Mapa de Calor: Materiais vs Categorias ({conc_selecionado_heat})"
+            else:
+                df_heat_filtered = df_mat_processed
+                title_heat = "Mapa de Calor: Materiais vs Categorias (Todos os Concorrentes)"
+            
+            # Matriz Material x Categoria
+            df_heatmap = df_heat_filtered.groupby(['Material', 'Categoria']).size().reset_index(name='Contagem')
+            
+            fig_heat = px.density_heatmap(
+                df_heatmap,
+                x="Categoria",
+                y="Material",
+                z="Contagem",
+                color_continuous_scale="Viridis",
+                title=title_heat,
+                text_auto=True
+            )
+            fig_heat.update_layout(height=600)
+            st.plotly_chart(fig_heat, use_container_width=True)
+        
+    else:
+        st.info("Sem dados de composição disponíveis.")
+
+except Exception as e:
+    st.error(f"Erro na análise de materiais: {e}")
+
+st.markdown("---")
+
+
+
+# Seção 7: Análise de Descontos
+st.header("🏷️ Análise de Descontos por Categoria")
+
+query_descontos = f"""
+SELECT 
+    p.category_normalized as Categoria,
+    c.competitor_name as Concorrente,
+    AVG((p.price_original - p.price_final) / NULLIF(p.price_original, 0) * 100) as Desconto_Medio
+FROM `{PROJECT_ID}.{DATASET_ID}.dim_products` p
+JOIN `{PROJECT_ID}.{DATASET_ID}.dim_competitors` c ON p.competitor_id = c.competitor_id
+WHERE {where_clause.replace('competitor_id', 'p.competitor_id').replace('category_group', 'p.category_group').replace('category_normalized', 'p.category_normalized').replace('captured_at', 'p.captured_at')}
+  AND p.price_original > p.price_final
+GROUP BY 1, 2
+HAVING Desconto_Medio > 0
+ORDER BY 3 DESC
+"""
+
+try:
+    df_descontos = run_query(query_descontos)
+    
+    if not df_descontos.empty:
+        fig_desc = px.bar(
+            df_descontos,
+            x="Categoria",
+            y="Desconto_Medio",
+            color="Concorrente",
+            barmode='group',
+            title="Média de Desconto (%) por Categoria",
+            text_auto='.1f'
+        )
+        fig_desc.update_layout(yaxis_title="Desconto Médio (%)")
+        st.plotly_chart(fig_desc, use_container_width=True)
+    else:
+        st.info("Nenhum desconto significativo encontrado nos filtros selecionados.")
+
+except Exception as e:
+    st.error(f"Erro na análise de descontos: {e}")
 
 st.markdown("---")
 
